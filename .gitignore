@@ -2,3 +2,4 @@ outils/
 captures/
 src/
 .DS_Store
+*.avant-noir-blanc
